@@ -1,5 +1,7 @@
 # Corvus Eval Benchmarks
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/rookery-labs/corvus-eval-benchmarks/badge)](https://scorecard.dev/viewer/?uri=github.com/rookery-labs/corvus-eval-benchmarks)
+
 Evaluation benches, navigation trace datasets, Expected Calibration Error (ECE) metrology, and static INT8 quantization pipelines for the **Corvus** browser ecosystem.
 
 ## Components
